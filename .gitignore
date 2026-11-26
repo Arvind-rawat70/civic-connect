@@ -1,0 +1,12 @@
+venv/
+**/venv/
+.venv/
+**/.venv/
+target/
+**/target/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+.env
+ai/results/count_video.mp4

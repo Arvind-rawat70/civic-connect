@@ -1,0 +1,6 @@
+path: C:/Users/arvind rawat/OneDrive/Desktop/final_year/ai
+train: train/images
+val: valid/images
+
+nc: 1
+names: ['pothole']
