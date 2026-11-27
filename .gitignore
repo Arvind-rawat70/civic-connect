@@ -12,3 +12,7 @@ __pycache__/
 ai/results/count_video.mp4
 
 .git_backup/
+
+target/
+*.jar
+*.class

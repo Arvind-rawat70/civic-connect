@@ -5,7 +5,7 @@ import axios from 'axios'
 // =========================
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ||
-  'https://civicmind-ai-xuhf.onrender.com'
+  'http://127.0.0.1:3188'
 
 // =========================
 // AXIOS INSTANCE
